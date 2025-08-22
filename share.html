@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JC Plug Downloads</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body { background: black; color: white; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 20px; }
+    .download-box { border: 2px solid red; padding: 10px; border-radius: 8px; width: 200px; text-align: center; }
+    .download-box a { color: white; text-decoration: none; }
+    .snowflake { color: white; }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center;">🎶 Your Private Downloads</h1>
+  <div class="downloads" id="downloads"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="supabase.js"></script>
+  <script src="share.js"></script>
+</body>
+</html>

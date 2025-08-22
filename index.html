@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JC Plug Uploader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎵 JC Plug Uploader</h1>
+    <input type="file" id="fileInput" multiple accept=".mp3,.wav" />
+    <div id="fileList"></div>
+    <button id="generateLinkBtn">Generate Link</button>
+  </div>
+
+  <!-- Modal for generated link -->
+  <div id="linkModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Your Private Link</h2>
+      <input type="text" id="generatedLink" readonly />
+      <button id="copyLinkBtn">Copy</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

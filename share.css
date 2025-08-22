@@ -1,0 +1,83 @@
+/* share.css */
+
+/* General page style */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+  text-shadow: 0 0 8px red;
+}
+
+/* Container for download boxes */
+#downloads {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Individual file box */
+.file-box {
+  border: 2px solid red;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.file-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.9);
+}
+
+.file-name {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  word-break: break-word;
+  color: white;
+}
+
+.download-btn {
+  display: inline-block;
+  padding: 8px 12px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background: darkred;
+}
+
+/* Snowflake animation */
+.snowflake {
+  position: fixed;
+  top: -10px;
+  color: white;
+  font-size: 1em;
+  user-select: none;
+  z-index: 9999;
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh) rotate(0deg); }
+  100% { transform: translateY(100vh) rotate(360deg); }
+}
